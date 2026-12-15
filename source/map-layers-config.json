@@ -58,33 +58,6 @@
     }
   },
   {
-    "id": "mus_imagery",
-    "type": "raster",
-    "name": "2018 Imagery",
-    "directory": "Imagery",
-    "group": "Aerial Imagery",
-    "image": "https://gis.coz.org/map-data/preview-images/ortho.jpg",
-    "source": "img_satellite_2018_mus",
-    "sourceType": {
-      "type": "raster",
-      "tiles": [
-        "https://311.coz.org/static/data/raster-tiles/img_satellite_2018_mus/{z}/{x}/{y}.webp"
-      ],
-      "tileSize": 256,
-      "attribution": "<a href='http://muskingumcountyauditor.org/Home.aspx?PageID=20' target='_blank'>Imagery &copy; 2015 Muskingum County</a>",
-      "maxzoom": 20
-    },
-    "paint": {
-      "raster-opacity": 1
-    },
-    "layout": {
-      "visibility": "none"
-    },
-    "metadata": {
-      "popup": false
-    }
-  },
-  {
     "id": "img_osip_2020",
     "type": "raster",
     "name": "2020 Imagery",
